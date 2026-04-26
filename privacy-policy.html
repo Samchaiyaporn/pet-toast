@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — AI Video Editor</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f8fafc;
+      color: #1e293b;
+      line-height: 1.7;
+    }
+    header {
+      background: linear-gradient(135deg, #065f46 0%, #047857 50%, #10b981 100%);
+      color: #fff;
+      padding: 48px 24px 36px;
+      text-align: center;
+    }
+    header h1 { font-size: 2rem; font-weight: 700; margin-bottom: 8px; }
+    header p  { color: #a7f3d0; font-size: 0.95rem; }
+    .container {
+      max-width: 820px;
+      margin: 48px auto;
+      padding: 0 24px 80px;
+    }
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #047857;
+      margin: 36px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #d1fae5;
+    }
+    p, li { color: #334155; margin-bottom: 10px; }
+    ul { padding-left: 22px; margin-bottom: 10px; }
+    li { margin-bottom: 6px; }
+    .updated {
+      display: inline-block;
+      background: #ecfdf5;
+      color: #047857;
+      font-size: 0.82rem;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 32px;
+      font-weight: 500;
+    }
+    .highlight {
+      background: #ecfdf5;
+      border-left: 4px solid #10b981;
+      padding: 14px 18px;
+      border-radius: 6px;
+      margin: 16px 0;
+    }
+    .highlight strong { color: #065f46; }
+    footer {
+      text-align: center;
+      color: #94a3b8;
+      font-size: 0.82rem;
+      padding: 24px;
+      border-top: 1px solid #e2e8f0;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🎬 AI Video Editor</h1>
+  <p>Privacy Policy</p>
+</header>
+
+<div class="container">
+  <span class="updated">Last updated: April 26, 2025</span>
+
+  <div class="highlight">
+    <strong>Short version:</strong> AI Video Editor runs locally on your device. We do not collect, store, or transmit your personal data to any server we operate. API keys and tokens are stored only on your own machine.
+  </div>
+
+  <h2>1. Overview</h2>
+  <p>AI Video Editor ("the Application") is a locally-run desktop application. This Privacy Policy explains what data is processed, where it goes, and how it is protected.</p>
+
+  <h2>2. Data We Do NOT Collect</h2>
+  <ul>
+    <li>We do not operate any server or database</li>
+    <li>We do not collect analytics, crash reports, or usage statistics</li>
+    <li>We do not store your video files, images, or API keys on any remote server</li>
+    <li>We do not sell, rent, or share your information with any third party on our own behalf</li>
+  </ul>
+
+  <h2>3. Data Stored Locally on Your Device</h2>
+  <p>The Application stores the following data <strong>only on your own computer</strong>:</p>
+  <ul>
+    <li><strong>settings.json</strong> — your API keys (Anthropic, TikTok, ElevenLabs, etc.) and UI preferences. This file is stored next to the application and never leaves your device unless you share it yourself.</li>
+    <li><strong>Temporary files</strong> — rendered video clips, TTS audio, and thumbnails are written to your system's temp folder (<code>%TEMP%\ai_video_editor</code> on Windows, <code>/tmp/ai_video_editor</code> on macOS/Linux) and are not permanently retained.</li>
+  </ul>
+
+  <h2>4. Data Sent to Third-Party APIs</h2>
+  <p>When you use the Application, certain data is sent to third-party services you choose to connect. We are not responsible for how those services handle your data.</p>
+  <ul>
+    <li><strong>AI Providers (Anthropic, OpenAI, Google Gemini, etc.)</strong> — your product name, description, and footage metadata (file names, durations) are included in the prompt. No video frames or image files are sent.</li>
+    <li><strong>TTS Engines (Microsoft Edge TTS, ElevenLabs, Google Cloud TTS)</strong> — the voiceover text you enter is sent to generate audio.</li>
+    <li><strong>TikTok Content Posting API</strong> — when you choose to post a draft, the rendered video file and caption are uploaded to TikTok on your behalf using the OAuth access token you authorised.</li>
+  </ul>
+  <p>Each provider has its own privacy policy. We encourage you to review them.</p>
+
+  <h2>5. TikTok OAuth & Permissions</h2>
+  <p>When you connect your TikTok account, the Application requests only the <strong>video.publish</strong> scope. This allows the Application to upload videos as drafts. The Application does not access:</p>
+  <ul>
+    <li>Your TikTok inbox or messages</li>
+    <li>Your follower or following list</li>
+    <li>Your profile data beyond the access token itself</li>
+    <li>Any private or personal account data</li>
+  </ul>
+  <p>Your TikTok access token is stored locally in <code>settings.json</code> and is never transmitted to any server operated by us.</p>
+
+  <h2>6. Children's Privacy</h2>
+  <p>The Application is not directed at children under 13. We do not knowingly process information relating to children.</p>
+
+  <h2>7. Security</h2>
+  <p>API keys and tokens are stored in a plain-text JSON file on your local device. You are responsible for securing access to your machine and this file. We recommend adding <code>settings.json</code> to your <code>.gitignore</code> to prevent accidental exposure.</p>
+
+  <h2>8. Changes to This Policy</h2>
+  <p>We may update this Privacy Policy from time to time. The "Last updated" date at the top will reflect any changes. Continued use of the Application after changes constitutes acceptance of the revised Policy.</p>
+
+  <h2>9. Contact</h2>
+  <p>If you have any questions about this Privacy Policy, please open an issue in the project repository or contact the developer directly.</p>
+</div>
+
+<footer>© 2025 AI Video Editor. All rights reserved.</footer>
+
+</body>
+</html>
